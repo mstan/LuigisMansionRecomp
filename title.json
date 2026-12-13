@@ -1,0 +1,45 @@
+{
+  "name": "Luigi's Mansion",
+  "disc_id": "GLME01",
+  "revision": 0,
+  "disc_number": 0,
+  "disc_size": 1459978240,
+  "disc_sha256": "089df26c394fa215cdf91a50f6d7119c5ea9d234ccef0b9f790126d3f8eacbf8",
+  "dol_sha256": "5fa47c058d24204697d71b8ccbfa3fd246cf513fd0a34425983f182ba1465276",
+  "apploader_sha256": "3e573d405aed116e92fa9a73743a9b45a2627d81865ecf7236ce44f060656466",
+  "rel_count": 0,
+  "annotation_repository": "https://github.com/SomeJakeGuy/lm-decomp.git",
+  "annotation_commit": "90ab2337b59ed4bf16859be4de8e1e9b92a5188d",
+  "annotation_config": "config/GLME01/config.yml",
+  "annotation_overlay": true,
+  "application": {
+    "executable": "LuigisMansion",
+    "profile_name": "LuigisMansion",
+    "players": 1,
+    "native_fps": 30,
+    "internal_scale": 1,
+    "interpolation_fps": 30,
+    "widescreen": false,
+    "receipt": "integrated-title/build.json"
+  },
+  "build": {
+    "recipe": "function-native",
+    "function_arguments": [
+      "function_native.pad_read",
+      "function_native.no_rel",
+      "function_native.no_rel",
+      "function_native.no_wait",
+      "function_native.no_wait",
+      "function_native.no_wait",
+      "function_native.thread_save",
+      "function_native.thread_rfi"
+    ]
+  },
+  "function_native": {
+    "pad_read": "0x801E9E5C",
+    "no_rel": 0,
+    "no_wait": 0,
+    "thread_save": "0x801E082C",
+    "thread_rfi": "0x801DBBC4"
+  }
+}
