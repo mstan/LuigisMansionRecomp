@@ -24,6 +24,9 @@
   },
   "build": {
     "recipe": "function-native",
+    "selections": {
+      "firmware_cpu": "module"
+    },
     "function_arguments": [
       "function_native.pad_read",
       "function_native.no_rel",
