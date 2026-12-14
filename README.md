@@ -3,7 +3,39 @@
 This private GameCube title uses [gcnllr](https://github.com/mstan/gcnllr)
 and the shared recomp-ui launcher. It targets the original USA disc
 (`GLME01`, revision 0). Select the matching disc image and GameCube IPL
-in the launcher. The game starts with original framing and native timing.
+in the launcher. Open Mods to change the presentation and controls.
+
+## Playing
+
+Fresh profiles use Fit to screen and 60 fps presentation. The game still
+updates at 30 fps. Choose a fixed 16:9, 21:9 or 32:9 window inside the
+display, or disable Widescreen for the original framing. Frame interpolation
+offers native timing, 60 fps, 120 fps and display refresh.
+
+For mouse aiming, select Keyboard for Player 1 in Controls and enable
+Mouse + Keyboard in Mods. Click inside the game to capture the pointer.
+Press Escape to release it and open sensitivity settings. You can also
+adjust sensitivity, invert vertical aim and change bindings in Mods.
+Flick toward the direction you want Luigi to face. He turns through the
+shorter arc and slows as he lines up. Flick up to face the back of the
+room. Hold the tilt binding to keep facing the
+same direction while raising or lowering the beam. Inversion affects
+only this tilt gesture.
+
+| Action | Default |
+| --- | --- |
+| Move relative to the room camera | W A S D |
+| Face a direction on screen | Mouse flick |
+| Tilt the flashlight or nozzle | Hold Left Shift or middle mouse and move up or down |
+| Vacuum / gentle suction | Left mouse / Left Ctrl |
+| Fire element / gentle spray | Right mouse / R |
+| Keep the flashlight off | Hold F, release to turn it back on |
+| Interact / call Mario | E or Space |
+| Inspect / map / inventory | Q / Tab / I |
+| Start or pause | Enter or P |
+| Confirm / back in menus | E, Space or left click / Backspace or right click |
+
+Select a gamepad for Player 1 to return to controller play.
 
 ## Developer build
 
