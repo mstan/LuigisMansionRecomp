@@ -26,3 +26,10 @@ under [CC0 1.0](https://github.com/SomeJakeGuy/lm-decomp/blob/90ab2337b59ed4bf16
 Symbol names and source ranges describe the original program. They do
 not establish a matching implementation. Generated code, extracted data,
 firmware, recordings and memory cards stay outside this repository.
+
+The native firmware module covers the exception handlers installed during
+boot. The shared renderer prepares known effects before gameplay using
+`shaders/pipelines.json`. The initial set covers the opening, the lab,
+training, the foyer and the first Parlor visit. New effects can still
+compile as you play. See the engine's [graphics preparation guide](gcnllr/docs/SHADER_PREPARATION.md)
+for the portable recipe format and update procedure.
