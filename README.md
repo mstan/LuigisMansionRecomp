@@ -1,6 +1,17 @@
-# Luigi's Mansion
+# Luigi’s Mansion
 
-This private GameCube title uses [gcnllr](https://github.com/mstan/gcnllr)
+> [!WARNING]
+> **Early preview — playtesters wanted**
+>
+> This game boots and appears to run well, but hasn’t been tested from start to finish.
+>
+> We’re sharing the source to show what [gcnllr](https://github.com/mstan/gcnllr) can do and find early playtesters. Build from source or [join RAID](https://discord.gg/Ad9BwSzctP) to request a playtest build.
+
+![Luigi’s Mansion gameplay](docs/preview/01-exploring-the-foyer.jpg)
+
+<a href="docs/preview/02-the-locked-door.jpg"><img src="docs/preview/02-the-locked-door.jpg" width="49%" alt="Luigi’s Mansion — the locked door"></a> <a href="docs/preview/03-looking-upstairs.jpg"><img src="docs/preview/03-looking-upstairs.jpg" width="49%" alt="Luigi’s Mansion — looking upstairs"></a>
+
+This GameCube title uses [gcnllr](https://github.com/mstan/gcnllr)
 and the shared recomp-ui launcher. It targets the original USA disc
 (`GLME01`, revision 0). Select the matching disc image and GameCube IPL
 in the launcher. Open Mods to change the presentation and controls.
@@ -65,3 +76,13 @@ boot. The shared renderer prepares known effects before gameplay using
 training, the foyer and the first Parlor visit. New effects can still
 compile as you play. See the engine's [graphics preparation guide](gcnllr/docs/SHADER_PREPARATION.md)
 for the portable recipe format and update procedure.
+
+---
+
+<p align="center">
+  <sub><b>R.A.I.D. — Retro AI Development</b> · a Discord for AI-assisted retro reverse-engineering, decomp &amp; recomp</sub>
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/Ad9BwSzctP"><img src=".github/raid-discord.png" alt="Join the Retro AI Development (R.A.I.D.) Discord" width="200"></a>
+</p>
